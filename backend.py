@@ -1,10 +1,13 @@
-import os
+# import os
+# from dotenv import load_dotenv
+import streamlit as st
 import requests
-from dotenv import load_dotenv
 
 # Loading an API KEY from .env file
-load_dotenv()
-API_KEY = os.getenv("API_KEY")
+# load_dotenv()
+# API_KEY = os.getenv("API_KEY")
+
+API_KEY = st.secrets["API_KEY"]
 
 # Defining a function which gets data from user and returns Data from API
 def get_data(place, forecast_days) :
